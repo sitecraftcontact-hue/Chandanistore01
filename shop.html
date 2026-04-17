@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop – Chandni Shringar | Buy Bangles Online</title>
+  <meta name="description" content="Browse and order premium bangles from Chandni Shringar – Bridal, Custom, Glass & Fancy bangles. Order via WhatsApp." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💫</text></svg>" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="main-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-name">✦ Chandni Shringar</span>
+      <span class="logo-tag">Since 1992 &nbsp;|&nbsp; All Types of Bangles Under One Roof</span>
+    </a>
+    <nav id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active nav-shop">Shop</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== SHOP HERO ===== -->
+<div class="shop-hero">
+  <div class="container">
+    <h1>✦ Our Bangle Collection</h1>
+    <p>Handpicked styles for every occasion — add to cart &amp; order via WhatsApp</p>
+    <div class="search-bar-wrap">
+      <input type="text" id="search-input" placeholder="Search bangles..." autocomplete="off" />
+      <span class="search-icon">🔍</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SHOP LAYOUT ===== -->
+<div class="container">
+  <div class="shop-layout">
+
+    <!-- PRODUCTS -->
+    <div>
+      <div class="product-grid" id="product-grid">
+        <!-- rendered by JS -->
+      </div>
+      <p id="no-results" style="display:none;color:var(--text-light);text-align:center;padding:40px 0;font-size:1rem;">
+        No products found. Try a different search.
+      </p>
+    </div>
+
+    <!-- CART PANEL -->
+    <div class="cart-panel">
+      <h2>🛒 Your Cart <span id="cart-count" style="background:var(--pink-dark);color:white;border-radius:50%;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:0.75rem;margin-left:4px;">0</span></h2>
+
+      <div class="cart-items" id="cart-items">
+        <p class="cart-empty">Your cart is empty.<br>Add some bangles! 💕</p>
+      </div>
+
+      <div class="cart-total" id="cart-total" style="display:none;">
+        <span>Total</span>
+        <span id="total-amount">₹0</span>
+      </div>
+
+      <!-- ORDER FORM -->
+      <div class="order-form" id="order-form" style="display:none;">
+        <h3>📋 Delivery Details</h3>
+        <div class="form-group">
+          <label>Your Name *</label>
+          <input type="text" id="cust-name" placeholder="Enter your full name" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" id="cust-phone" placeholder="+91 XXXXX XXXXX" />
+        </div>
+        <div class="form-group">
+          <label>Delivery Address *</label>
+          <textarea id="cust-address" placeholder="House no., street, city, PIN code"></textarea>
+        </div>
+        <button class="place-order-btn" id="place-order-btn" onclick="placeOrder()">
+          💬 Place Order on WhatsApp
+        </button>
+        <p class="no-items-msg" id="form-error" style="display:none;color:var(--pink-dark);"></p>
+      </div>
+
+      <p class="no-items-msg" id="cart-hint">Add products to proceed with your order.</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">✦ Chandni Shringar</div>
+        <div class="footer-tagline">Since 1992 &nbsp;|&nbsp; All Types of Bangles Under One Roof</div>
+        <p class="footer-about">
+          Patna's most trusted bangle shop offering premium, custom, bridal, and everyday bangles.
+          Visit us in Mithapur or order via WhatsApp.
+        </p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><span>📍</span><span>Bengali Rd, Mithapur, Patna, Bihar</span></li>
+          <li><span>📞</span><a href="tel:+918294444059" style="color:rgba(255,255,255,0.65)">+91 82944 44059</a></li>
+          <li><span>✉️</span><a href="mailto:chandnishringar01@gmail.com" style="color:rgba(255,255,255,0.65);word-break:break-all;">chandnishringar01@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Chandni Shringar, Patna. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="https://instagram.com/chandnishringar" target="_blank" class="social-btn">📸</a>
+        <a href="https://wa.me/918294444059" target="_blank" class="social-btn">💬</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/918294444059" target="_blank" class="wa-float" title="Chat on WhatsApp">💬</a>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
